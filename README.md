@@ -57,15 +57,25 @@ No break-day?
 # Useful links
 
 [Duolingo (CEFR learning) ](https://www.duolingo.com/)
+
 [Lute (Learn using text)](https://luteorg.github.io/lute-manual/)
+
 [yourdailygerman (Pronunciation and grammar)](https://www.yourdailygerman.com)
+
 [SubtitleEdit (Transcribe and Translate tool)](https://www.nikse.dk/subtitleedit) 
+
 [Goethe (Official mock test)](https://www.goethe.de/ins/mm/en/spr/prf.html) 
+
 [CCC (useful if you are applying for IT)](https://media.ccc.de) 
+
 [24 Deutsch (Watch recorded Sprechen session)](https://youtube.com/playlist?list=PLyehE9tBUdvmwuQFwXcBxDrG9KaTx-koR&si=Vw9gdJ8so82BRqmV) 
+
 [Nicos Weg (A1-B1 language learning films)](https://youtube.com/playlist?list=PLs7zUO7VPyJ7n29SeiN1tK4Z-Alh1WHyM&si=yYBxv43-Q3RNWQnj) 
+
 [pr0gramm (imageboard)](https://pr0gramm.com/) 
+
 [debeste (imageboard)](https://debeste.de/) 
+
 [obsidian (digital note taking)](https://obsidian.md/) 
 
 
